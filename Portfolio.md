@@ -1,94 +1,103 @@
-# Portfolio de Lucía Culla
+# Portfolio físico — Lucía Culla
 
-> Documento de referencia del proyecto. Léelo antes de proponer o realizar cambios en el portfolio. Mantén los datos fieles a las fuentes y conserva la estética Wii salvo que Lucía pida otra dirección.
+> Documento base para desarrollar la versión web del portfolio. Esta versión describe el objeto editorial físico presentado el 15 de diciembre de 2026. No confundirlo con la antigua propuesta web inspirada en el menú de Wii: la dirección actual parte del lenguaje material y gráfico del portfolio impreso.
 
-## Concepto
+## Concepto general
 
-Portfolio personal de diseño gráfico presentado como una interfaz inspirada en el menú de la Nintendo Wii. La navegación transforma los proyectos en canales seleccionables: una bienvenida breve da paso al menú, desde donde se abren los proyectos, el perfil personal y el currículum. El tono combina nostalgia digital, claridad y un carácter cercano y lúdico.
+El portfolio se plantea como una publicación editorial y un objeto de presentación. No es únicamente un contenedor de trabajos: su formato, materialidad, sistema de navegación y recursos gráficos forman parte de la identidad del proyecto.
 
-## Estética y dirección visual
+La intención es que el usuario descubra el contenido progresivamente y que la manipulación del objeto participe en la experiencia de lectura. El portfolio reúne proyectos diferentes, por lo que necesita una estructura capaz de darles unidad sin borrar la identidad particular de cada uno.
 
-- Referencia principal: menú y sistema visual de Wii, con una pantalla inicial negra de seguridad y una interfaz de canales.
-- Fondo del menú: grises claros con líneas y degradados suaves, para recordar una pantalla de consola.
-- Acentos: azul cielo (`#79c9ed`) y grises medios; tarjetas blancas con bordes redondeados, brillos y sombras discretas.
-- Controles: botones circulares en la franja inferior, reloj central y flecha para pasar de página.
-- Cursor: mano personalizada de alto contraste. En la pantalla negra debe distinguirse claramente.
-- Perfil: Mii femenino sencillo, de pelo negro y facciones pequeñas; evitar rasgos recargados o un aspecto extraño.
-- Mantener una composición limpia, legible y coherente con la interfaz Wii. No introducir estilos decorativos ajenos a esta dirección sin petición expresa.
+## Antecedentes e intereses
 
-## Navegación y estructura
+Dos proyectos anteriores ayudan a explicar el punto de partida:
 
-1. **Inicio:** pantalla negra de advertencia inspirada en Wii; el botón «Press A to continue» abre el menú.
-2. **Menú:** cuadrícula de canales de proyectos, navegación entre páginas y franja inferior con accesos al perfil y al currículum.
-3. **Proyectos:** cada canal abre una ficha con título, descripción y espacio visual del proyecto.
-4. **Perfil:** presentación de Lucía Culla con el Mii.
-5. **Currículum:** vista accesible desde el botón inferior derecho.
+### Archive of Growing Up
+Proyecto editorial sobre memoria, identidad y crecimiento personal. Se trabaja con fotografías, textos y un objeto físico de archivo. El formato permite interactuar con la publicación y construye una narrativa a través de la secuencia y de los elementos materiales.
 
-El HTML también incluye controles de edición de contenido y anotaciones para facilitar futuras iteraciones.
+### La forma del tiempo
+Calendario emocional que utiliza el color y el crochet para representar estados de ánimo. Convierte una experiencia abstracta —las emociones y el paso del tiempo— en un registro visual y táctil.
 
-## Identidad y presentación
+### Aprendizajes que pasan al portfolio
+- Interés por formatos pequeños y objetos editoriales con los que el usuario pueda interactuar.
+- La gráfica como lenguaje narrativo, no solo como decoración o información.
+- El formato y el soporte como parte del significado.
+- La importancia de construir una experiencia de lectura.
 
-- Nombre: **Lucía Culla**.
-- Perfil: estudiante de Diseño Gráfico; el portfolio reúne una selección de proyectos, ideas y experimentaciones de su recorrido creativo.
-- Ubicación indicada en el perfil: Barcelona.
-- Frase de perfil: «Soy estudiante de Diseño Gráfico. Este espacio reúne una selección de proyectos, ideas y experimentaciones que forman parte de mi recorrido creativo.»
-- Correo indicado en el currículum: [lculla@elisava.net](mailto:lculla@elisava.net).
-- El teléfono del PDF original se omite en la versión pública por petición de Lucía.
+## Investigación / moodboard
 
-## Currículum
+La investigación visual reúne referencias de publicaciones, libros de artista y objetos editoriales. En el moodboard se observan distintas maneras de trabajar con:
 
-Datos tomados de la página 3 del PDF *Culla Lucia Elisava Portfolio _compressed.pdf* y traducidos al español, sin añadir información externa.
+- Formatos pequeños y publicaciones manipulables.
+- Encuadernaciones y sistemas de unión no convencionales.
+- Libros desplegables y estructuras que revelan el contenido por partes.
+- Composición tipográfica experimental y relación entre texto e imagen.
+- Colores planos, formas gráficas contundentes y elementos troquelados.
+- Materiales y acabados que hacen visible la dimensión física de la publicación.
 
-### Formación
+La investigación no se plantea como una búsqueda de una estética que copiar, sino como una selección de estrategias que puedan trasladarse al proyecto. De ella se extraen tres ideas principales: un elemento gráfico para ordenar e identificar los proyectos, una estructura desplegable y el uso de colores planos.
 
-- **2024 — Actualidad:** Diseño e Innovación en Diseño Gráfico — Elisava, Facultad de Diseño e Ingeniería de Barcelona.
-- **2022 — 2024:** Educación Secundaria Obligatoria y Bachillerato de Humanidades — Col·legi Mare de Déu dels Àngels.
+## Decisiones de diseño del portfolio físico
 
-### Experiencia laboral
+### 1. Formato desplegable
+La estructura desplegable rompe con la lectura lineal de un documento convencional. Permite descubrir las distintas partes de manera progresiva y organiza la presentación en secciones diferenciadas. La apertura y la manipulación del objeto forman parte de la experiencia de lectura.
 
-- **2024 — Actualidad:** Profesora de inglés en una academia.
-- **Julio — agosto de 2026:** Asistente de recursos humanos en una empresa de logística.
-- **2024 — 2026:** Camarera de festival y personal de bar.
-- **2025 — 2026:** Anfitriona del Club Lounge en Hotel ARTS.
+### 2. Embossing / relieve en seco
+La cubierta utiliza el propio papel como recurso gráfico. El relieve introduce una dimensión táctil y permite que la identidad aparezca mediante la luz, la sombra y la textura, sin depender únicamente de la tinta. Es una intervención contenida que refuerza el carácter de objeto editorial.
 
-### Idiomas
+### 3. Hilo rojo
+El hilo rojo introduce una línea física y cromática que conecta las partes del objeto. Funciona como recurso de continuidad y cohesión entre proyectos con lenguajes visuales diferentes. También aporta contraste y una referencia material al proceso de construcción manual.
 
-- Inglés: avanzado (certificado C1).
-- Español: nativo.
-- Catalán: nativo.
-- Francés: intermedio (certificado B1).
+### 4. Sistema de separadores troquelados
+Cada proyecto se identifica mediante una forma troquelada. El sistema ayuda a ordenar el contenido, marca los cambios de sección y crea una señal visual reconocible. Las formas varían para distinguir los proyectos, mientras que el tratamiento común mantiene la unidad del conjunto.
 
-### Programas
+### 5. Color
+El rojo actúa como color principal y se combina con blanco y negro. Los colores planos ayudan a estructurar la publicación, reforzar los separadores y mantener una identidad común sin competir con las imágenes de los proyectos.
 
-- InDesign: avanzado.
-- Illustrator: avanzado.
-- Photoshop: intermedio.
-- After Effects: intermedio.
-- Lightroom: intermedio.
-- Premiere Pro: intermedio.
-- AutoCAD: básico.
-- Figma: básico.
-- Procreate: avanzado.
+### 6. Organización editorial
+Cada proyecto se introduce con su título, una categoría o disciplina y un texto breve que permite entender su intención. Las fotografías muestran las aplicaciones y los resultados. La organización busca equilibrar la presentación del concepto con la documentación visual.
 
-### Contacto
+## Sistema visual y experiencia
 
-- Correo: lculla@elisava.net.
-- Teléfono: omitido en la versión pública por petición de Lucía.
+Las decisiones cumplen funciones complementarias:
+- **Embossing:** identidad y materialidad.
+- **Hilo rojo:** continuidad y cohesión.
+- **Desplegable:** estructura y experiencia de lectura.
+- **Troqueles:** orientación e identificación de proyectos.
+- **Colores planos:** jerarquía y unidad visual.
 
-## Proyectos que aparecen actualmente en el menú
+El objetivo es que formato, materialidad y gráfica trabajen conjuntamente. El portfolio debe leerse como una publicación con lenguaje propio y, al mismo tiempo, permitir que cada proyecto conserve su personalidad.
 
-- **Mercat de les Flors:** identidad visual, sistema gráfico y aplicaciones para un espacio cultural.
-- **1%:** proyecto de fotografía y comunicación visual.
-- **A Alcoi — Ovidi Montllor:** diseño de packaging y desarrollo de una propuesta visual.
-- **Pre-Fabricated:** diseño editorial, tipografía y experimentación con la composición.
-- **20.000 especies de abejas:** cartel cinematográfico basado en una interpretación conceptual de la película.
-- **Nuevo proyecto:** canal de reserva con texto provisional; no completar hasta recibir información de Lucía.
+## Contenido de la presentación del 15 de diciembre de 2026
 
-## Criterios para futuras ediciones
+### Antecedentes
+- *Archive of Growing Up*: publicación física, memoria, crecimiento e interacción con el objeto.
+- *La forma del tiempo*: calendario emocional, color, crochet y registro táctil.
+- Idea compartida: formatos pequeños e interacción con el objeto; la gráfica como lenguaje narrativo.
 
-- Antes de editar, lee este documento y revisa el HTML actual.
-- Conserva el lenguaje visual Wii y la navegación existente.
-- Cambia solo lo que Lucía solicite expresamente.
-- No inventes ni completes datos biográficos, laborales, académicos o de proyectos.
-- Para el currículum, usa como fuente el PDF original; si un dato no es legible, consulta antes de inferirlo.
-- Considera los textos de reserva del HTML como contenido provisional, no como información confirmada.
+### Investigación
+Moodboard de referencias editoriales y libros de artista. La búsqueda se centra en elementos gráficos para ordenar e identificar proyectos, estructuras desplegables y colores planos.
+
+### Desarrollo del portfolio
+- Cubierta blanca con relieve en seco.
+- Hilo rojo como elemento de unión.
+- Estructura desplegable.
+- Separadores troquelados que identifican los proyectos.
+- Interior editorial con títulos, categorías, textos breves y fotografías.
+
+## Dirección para la futura versión web
+
+La web debe trasladar los principios del objeto físico al entorno digital sin simular literalmente el papel:
+- Mantener el rojo, blanco y negro como base cromática.
+- Usar tipografía de gran presencia y composición editorial.
+- Organizar el contenido como una secuencia de secciones que se descubren al desplazarse.
+- Traducir el desplegable a una navegación clara por capítulos o paneles.
+- Utilizar líneas rojas, formas recortadas y relieves gráficos sutiles como referencias al objeto físico.
+- Dar protagonismo a las fotografías reales del portfolio cuando estén disponibles.
+- Evitar recuperar la antigua estética Wii: la nueva web debe derivar del portfolio físico actual.
+
+## Criterios de contenido
+- No inventar nombres de referentes que no estén identificados en el moodboard.
+- No atribuir significados simbólicos cerrados a decisiones que se han definido principalmente por su función formal o material.
+- Diferenciar los datos explícitos de la presentación de las interpretaciones de diseño.
+- Completar las imágenes de los proyectos con fotografías originales cuando Lucía las facilite.
