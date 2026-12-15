@@ -1,103 +1,134 @@
-# Portfolio físico — Lucía Culla
+# Portfolio físico — estado del proyecto
 
-> Documento base para desarrollar la versión web del portfolio. Esta versión describe el objeto editorial físico presentado el 15 de diciembre de 2026. No confundirlo con la antigua propuesta web inspirada en el menú de Wii: la dirección actual parte del lenguaje material y gráfico del portfolio impreso.
+Última actualización: 15 de diciembre de 2026  
+Estado: revisión de concepto y prototipo después de la tutoría con el profesor.
 
-## Concepto general
+## 1. Objetivo del proyecto
 
-El portfolio se plantea como una publicación editorial y un objeto de presentación. No es únicamente un contenedor de trabajos: su formato, materialidad, sistema de navegación y recursos gráficos forman parte de la identidad del proyecto.
+Diseñar un portfolio físico de diseño gráfico que presente una selección de trabajos mediante un sistema editorial propio. El objeto debe ser cómodo de manipular, tener una presencia visual clara y dar unidad a proyectos que tienen identidades gráficas diferentes.
 
-La intención es que el usuario descubra el contenido progresivamente y que la manipulación del objeto participe en la experiencia de lectura. El portfolio reúne proyectos diferentes, por lo que necesita una estructura capaz de darles unidad sin borrar la identidad particular de cada uno.
+El portfolio se plantea como un tríptico desplegable. La estructura puede mantenerse, pero debe revisarse su escala y su lenguaje gráfico.
 
-## Antecedentes e intereses
+## 2. Feedback recibido en la presentación
 
-Dos proyectos anteriores ayudan a explicar el punto de partida:
+El profesor señaló los siguientes puntos:
 
-### Archive of Growing Up
-Proyecto editorial sobre memoria, identidad y crecimiento personal. Se trabaja con fotografías, textos y un objeto físico de archivo. El formato permite interactuar con la publicación y construye una narrativa a través de la secuencia y de los elementos materiales.
+1. **Formato demasiado pequeño.** Ampliar el tríptico para que tenga más presencia y permita leer y observar los proyectos con comodidad.
+2. **Eliminar los troqueles.** No aportan una función suficientemente clara al sistema; retirarlos.
+3. **Revisar los acabados del papel.** El interior brillante y el exterior granulado generan una diferencia que resulta extraña. Buscar coherencia entre ambas caras y materiales.
+4. **Eliminar el embossing.** En su estado actual ensucia el trabajo y no mejora la propuesta. No mantenerlo por el simple hecho de añadir un acabado especial.
+5. **Replantear la gráfica, especialmente el exterior.** La cubierta necesita una idea gráfica más sólida. No limitarse a retocar la solución anterior: reconsiderar el planteamiento exterior en conjunto.
 
-### La forma del tiempo
-Calendario emocional que utiliza el color y el crochet para representar estados de ánimo. Convierte una experiencia abstracta —las emociones y el paso del tiempo— en un registro visual y táctil.
+Estas observaciones deben tratarse como criterios de revisión, no como detalles menores de producción.
 
-### Aprendizajes que pasan al portfolio
-- Interés por formatos pequeños y objetos editoriales con los que el usuario pueda interactuar.
-- La gráfica como lenguaje narrativo, no solo como decoración o información.
-- El formato y el soporte como parte del significado.
-- La importancia de construir una experiencia de lectura.
+## 3. Decisiones: antes y después
 
-## Investigación / moodboard
+| Elemento | Propuesta anterior | Nueva dirección |
+|---|---|---|
+| Formato | Tríptico pequeño | Mantener el tríptico, pero aumentar considerablemente su tamaño |
+| Troqueles | Separadores troquelados | Eliminar |
+| Embossing | Relieve en seco en la cubierta | Eliminar |
+| Papeles | Exterior granulado e interior brillante | Elegir acabados compatibles y coherentes |
+| Gráfica exterior | Cubierta blanca con letras en relieve, hilo rojo y detalles manuscritos | Replantear desde la idea; todavía sin solución cerrada |
+| Hilo rojo | Hilo que envuelve el objeto | Decidir si tiene una función real en la nueva propuesta; no conservarlo automáticamente |
+| Interior | Composición editorial de los proyectos | Revisar escala, legibilidad y relación con el nuevo formato |
 
-La investigación visual reúne referencias de publicaciones, libros de artista y objetos editoriales. En el moodboard se observan distintas maneras de trabajar con:
+## 4. Qué debe conservarse
 
-- Formatos pequeños y publicaciones manipulables.
-- Encuadernaciones y sistemas de unión no convencionales.
-- Libros desplegables y estructuras que revelan el contenido por partes.
-- Composición tipográfica experimental y relación entre texto e imagen.
-- Colores planos, formas gráficas contundentes y elementos troquelados.
-- Materiales y acabados que hacen visible la dimensión física de la publicación.
+- La estructura de tríptico/desplegable como punto de partida, ahora a una escala mayor.
+- La idea de que el portfolio sea un objeto editorial y no simplemente un conjunto de hojas.
+- La unidad general entre los proyectos, sin borrar la identidad particular de cada uno.
+- La selección y el contenido de los trabajos del portfolio.
+- La intención de utilizar una gráfica propia y reconocible.
 
-La investigación no se plantea como una búsqueda de una estética que copiar, sino como una selección de estrategias que puedan trasladarse al proyecto. De ella se extraen tres ideas principales: un elemento gráfico para ordenar e identificar los proyectos, una estructura desplegable y el uso de colores planos.
+## 5. Qué debe replantearse
 
-## Decisiones de diseño del portfolio físico
+### 5.1 Escala y formato
 
-### 1. Formato desplegable
-La estructura desplegable rompe con la lectura lineal de un documento convencional. Permite descubrir las distintas partes de manera progresiva y organiza la presentación en secciones diferenciadas. La apertura y la manipulación del objeto forman parte de la experiencia de lectura.
+El tamaño actual limita la presencia del objeto y la lectura de las piezas. La siguiente maqueta debe probar una escala mayor antes de decidir los detalles gráficos.
 
-### 2. Embossing / relieve en seco
-La cubierta utiliza el propio papel como recurso gráfico. El relieve introduce una dimensión táctil y permite que la identidad aparezca mediante la luz, la sombra y la textura, sin depender únicamente de la tinta. Es una intervención contenida que refuerza el carácter de objeto editorial.
+Propuesta de trabajo:
+- Dibujar el tríptico completamente abierto y cerrado.
+- Probar al menos dos tamaños claramente distintos.
+- Comprobar cuánto espacio ocupa cada proyecto y cuánto aire necesita.
+- Revisar proporciones de portada, contraportada y paneles interiores.
+- Simular el tamaño real con papel económico antes de producir una maqueta cuidada.
 
-### 3. Hilo rojo
-El hilo rojo introduce una línea física y cromática que conecta las partes del objeto. Funciona como recurso de continuidad y cohesión entre proyectos con lenguajes visuales diferentes. También aporta contraste y una referencia material al proceso de construcción manual.
+No fijar todavía unas medidas definitivas: primero comparar prototipos físicos y comprobar su comodidad.
 
-### 4. Sistema de separadores troquelados
-Cada proyecto se identifica mediante una forma troquelada. El sistema ayuda a ordenar el contenido, marca los cambios de sección y crea una señal visual reconocible. Las formas varían para distinguir los proyectos, mientras que el tratamiento común mantiene la unidad del conjunto.
+### 5.2 Materialidad y acabados
 
-### 5. Color
-El rojo actúa como color principal y se combina con blanco y negro. Los colores planos ayudan a estructurar la publicación, reforzar los separadores y mantener una identidad común sin competir con las imágenes de los proyectos.
+El acabado debe responder al uso y al contenido, no añadirse como decoración.
 
-### 6. Organización editorial
-Cada proyecto se introduce con su título, una categoría o disciplina y un texto breve que permite entender su intención. Las fotografías muestran las aplicaciones y los resultados. La organización busca equilibrar la presentación del concepto con la documentación visual.
+Criterios:
+- Evitar un contraste accidental entre un exterior muy texturado y un interior brillante.
+- Buscar papeles de una misma familia o acabados que se perciban coherentes al tacto y a la vista.
+- Valorar un papel mate o satinado uniforme, según cómo reproduzca las fotografías y los colores.
+- Hacer pruebas impresas de imagen, negro, rojo y texto pequeño.
+- Eliminar el embossing de la siguiente maqueta.
 
-## Sistema visual y experiencia
+### 5.3 Gráfica exterior
 
-Las decisiones cumplen funciones complementarias:
-- **Embossing:** identidad y materialidad.
-- **Hilo rojo:** continuidad y cohesión.
-- **Desplegable:** estructura y experiencia de lectura.
-- **Troqueles:** orientación e identificación de proyectos.
-- **Colores planos:** jerarquía y unidad visual.
+Es la parte que necesita una revisión conceptual más profunda. La cubierta debe tener una idea clara y funcionar incluso antes de abrir el portfolio.
 
-El objetivo es que formato, materialidad y gráfica trabajen conjuntamente. El portfolio debe leerse como una publicación con lenguaje propio y, al mismo tiempo, permitir que cada proyecto conserve su personalidad.
+Preguntas para resolver:
+- ¿Qué debe comunicar la portada: nombre, profesión, carácter del portfolio o una idea visual?
+- ¿La gráfica debe ser principalmente tipográfica, basada en una forma, o combinar ambas?
+- ¿El rojo debe seguir siendo el elemento principal o puede cambiar su función?
+- ¿El hilo rojo tiene un papel estructural real o solo decora?
+- ¿Cómo se relaciona la cubierta con la gráfica interior sin anticipar ni competir con los proyectos?
 
-## Contenido de la presentación del 15 de diciembre de 2026
+Líneas de exploración posibles, todavía no elegidas:
+1. **Cubierta tipográfica:** trabajar el nombre y la palabra PORTFOLIO como composición principal, usando escala, corte, repetición o disposición.
+2. **Un gesto gráfico único:** desarrollar una forma, línea o bloque de color que continúe o se transforme al desplegar el tríptico.
+3. **Sistema de continuidad:** hacer que un mismo elemento gráfico conecte exterior e interior y tenga una función de orientación o composición.
 
-### Antecedentes
-- *Archive of Growing Up*: publicación física, memoria, crecimiento e interacción con el objeto.
-- *La forma del tiempo*: calendario emocional, color, crochet y registro táctil.
-- Idea compartida: formatos pequeños e interacción con el objeto; la gráfica como lenguaje narrativo.
+No combinar recursos por acumularlos. Cada elemento debe justificar su presencia.
 
-### Investigación
-Moodboard de referencias editoriales y libros de artista. La búsqueda se centra en elementos gráficos para ordenar e identificar proyectos, estructuras desplegables y colores planos.
+### 5.4 Interior
 
-### Desarrollo del portfolio
-- Cubierta blanca con relieve en seco.
-- Hilo rojo como elemento de unión.
-- Estructura desplegable.
-- Separadores troquelados que identifican los proyectos.
-- Interior editorial con títulos, categorías, textos breves y fotografías.
+- Reajustar la retícula al nuevo tamaño.
+- Dar más espacio a las fotografías y a los proyectos.
+- Mantener títulos, disciplina y textos breves con jerarquías claras.
+- Comprobar que el interior no quede excesivamente vacío ni saturado.
+- Dejar que cada proyecto conserve su propia identidad visual.
 
-## Dirección para la futura versión web
+## 6. Plan de trabajo para la siguiente revisión
 
-La web debe trasladar los principios del objeto físico al entorno digital sin simular literalmente el papel:
-- Mantener el rojo, blanco y negro como base cromática.
-- Usar tipografía de gran presencia y composición editorial.
-- Organizar el contenido como una secuencia de secciones que se descubren al desplazarse.
-- Traducir el desplegable a una navegación clara por capítulos o paneles.
-- Utilizar líneas rojas, formas recortadas y relieves gráficos sutiles como referencias al objeto físico.
-- Dar protagonismo a las fotografías reales del portfolio cuando estén disponibles.
-- Evitar recuperar la antigua estética Wii: la nueva web debe derivar del portfolio físico actual.
+1. **Maqueta estructural:** construir dos versiones grandes del tríptico, sin acabados ni gráfica definitiva.
+2. **Prueba de contenido:** colocar temporalmente los proyectos en los paneles para comprobar escala, lectura y ritmo.
+3. **Exploración de cubiertas:** desarrollar tres propuestas exteriores diferentes, preferiblemente primero en blanco y negro y después con color.
+4. **Prueba de materiales:** comparar muestras de papel y acabados con impresiones reales.
+5. **Revisión conjunta:** elegir una dirección y comprobar que funciona cerrada, abierta y en mano.
+6. **Maqueta final:** solo después de validar estructura, gráfica y materialidad, preparar el prototipo cuidado.
 
-## Criterios de contenido
-- No inventar nombres de referentes que no estén identificados en el moodboard.
-- No atribuir significados simbólicos cerrados a decisiones que se han definido principalmente por su función formal o material.
-- Diferenciar los datos explícitos de la presentación de las interpretaciones de diseño.
-- Completar las imágenes de los proyectos con fotografías originales cuando Lucía las facilite.
+## 7. Lista de comprobación
+
+- [ ] Tríptico claramente más grande que la versión anterior.
+- [ ] Sin troqueles.
+- [ ] Sin embossing.
+- [ ] Acabados exterior/interior coherentes.
+- [ ] Gráfica exterior replanteada desde una idea clara.
+- [ ] Hilo rojo revisado según su función.
+- [ ] Retícula interior adaptada al nuevo tamaño.
+- [ ] Fotografías y textos legibles a tamaño real.
+- [ ] Prueba física de apertura, cierre y manipulación.
+
+## 8. Sistema tipográfico definido para la web
+
+Estas son las tipografías indicadas para la versión digital del portfolio:
+- **H1:** Helvetica Neue Condensed Bold.
+- **Texto:** Helvetica Neue Regular.
+- **Detalles:** Baskerville Regular.
+
+La web queda aparcada temporalmente mientras se revisa el objeto físico. Esta especificación se conserva para retomarla más adelante.
+
+## 9. Modelo 3D exploratorio
+
+Se ha preparado un primer modelo 3D interactivo a partir de una fotografía de la portada anterior. Es una interpretación aproximada, no un modelo técnico definitivo. Deberá actualizarse cuando se defina la nueva estructura, escala y gráfica exterior.
+
+Archivo de referencia: `modelos/portfolio-3d.html`.
+
+## 10. Criterio general para la siguiente versión
+
+La siguiente propuesta no debe consistir en añadir más recursos gráficos ni acabados. Debe ser más grande, más clara y más coherente. La prioridad es resolver primero estructura, escala y concepto exterior; después, materialidad y detalles de producción.
